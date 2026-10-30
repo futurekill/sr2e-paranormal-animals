@@ -4,7 +4,7 @@
   "type": "npc",
   "img": "modules/sr2e-paranormal-animals/assets/creature_portraits/kludde.webp",
   "system": {
-    "biography": "<p>A Belgian shapeshifting spirit (no accepted taxonomy) with three forms — avian, canine, and feline. Dogs and cats always know it for what it is.</p><p><strong>Powers:</strong> Alienation (LOS), Blindness (LOS), Desire Reflection (LOS), Fear (LOS, canine form only), Hypnotic Song (Zone ×4, avian form only), Magical Resistance, Magic Sense, Psychokinesis</p><p><strong>Weaknesses:</strong> Allergy (Sunlight, Nuisance)</p><p><em>Attacks: 5M (canine form). Habitat: Urban fringes, plains, grassland, light woodland. Range: Belgium and the fringes of surrounding countries. Stats here are the canine form. Forms (all I2/4 W6 E7 R4**): Avian B3 Q6×3 S2, 6L Reach −1, fly ×6; Canine B5 Q6×6 S4, 5M; Feline B2 Q6×4 S1, 4L Reach −1. 3D6 Initiative dice. PAE p.67.</em></p>",
+    "biography": "<p>A Belgian shapeshifting spirit (no accepted taxonomy) with three forms — avian, canine, and feline. Dogs and cats always know it for what it is.</p><p><strong>Powers:</strong> Alienation (LOS), Blindness (LOS), Desire Reflection (LOS), Fear (LOS, canine form only), Hypnotic Song (Zone ×4, avian form only), Magical Resistance, Magic Sense, Psychokinesis</p><p><strong>Weaknesses:</strong> Allergy (Sunlight, Nuisance)</p><p><em>Attacks: 5M (canine form). Habitat: Urban fringes, plains, grassland, light woodland. Range: Belgium and the fringes of surrounding countries. The sheet's printed block is the canine form; the avian and feline forms are under Forms. All forms I2/4 W6 E(7) R4**: Avian B3 Q6×3 S2, 6L Reach −1, flying ×6; Canine B5 Q6×6 S4, 5M; Feline B2 Q6×4 S2, 4L Reach −1. 3D6 Initiative dice. Fear works in canine form only, Hypnotic Song in avian form only. PAE p.67.</em></p>",
     "race": "critter",
     "professionalRating": 0,
     "body": {
@@ -98,7 +98,40 @@
     "movement": {
       "walk": 6,
       "run": 36
-    }
+    },
+    "forms": [
+      {
+        "img": "",
+        "charisma": 1,
+        "intelligence": 2,
+        "willpower": 6,
+        "reactionMod": 0,
+        "initiativeDice": 3,
+        "ballistic": 0,
+        "impact": 0,
+        "key": "avian",
+        "name": "Avian form",
+        "body": 3,
+        "quickness": 6,
+        "strength": 2
+      },
+      {
+        "img": "",
+        "charisma": 1,
+        "intelligence": 2,
+        "willpower": 6,
+        "reactionMod": 0,
+        "initiativeDice": 3,
+        "ballistic": 0,
+        "impact": 0,
+        "key": "feline",
+        "name": "Feline form",
+        "body": 2,
+        "quickness": 6,
+        "strength": 2
+      }
+    ],
+    "activeForm": ""
   },
   "items": [],
   "effects": [],

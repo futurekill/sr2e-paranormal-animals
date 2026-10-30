@@ -16,7 +16,7 @@ A Foundry VTT V13 module bringing *Paranormal Animals of Europe* (FASA 7112) to 
 ## Requirements
 
 - Foundry VTT V13
-- The `sr2e` system, version 0.10.0 or later
+- The `sr2e` system, version 0.125.0 or later
 
 ## Installation
 

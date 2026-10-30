@@ -77,7 +77,10 @@ function critter(x) {
       dicePools: { combat: { value: 0, max: 0, bonus: 0 }, magic: { value: 0, max: 0, bonus: 0 } },
       initiative: { base: x.r, dice: x.initDice || 1, mod: 0, value: x.r },
       threatRating: tr,
-      movement: { walk: x.q, run: x.q * (x.moveMult || 3) }
+      movement: { walk: x.q, run: x.q * (x.moveMult || 3) },
+      // Alternate printed forms (sr2e ≥ 0.125.0 NPC forms); the actor's own block is the printed default.
+      ...(x.forms ? { forms: x.forms.map(f => ({ img: "", charisma: x.c, intelligence: x.i, willpower: x.w,
+        reactionMod: x.r - Math.floor((f.quickness + x.i) / 2), initiativeDice: x.initDice || 1, ballistic: 0, impact: 0, ...f })), activeForm: "" } : {})
     },
     items: [], effects: [], folder: null, sort: 0, flags: {}, _stats: STATS,
     prototypeToken: {
@@ -433,7 +436,9 @@ const CRITTERS = [
     desc: "A Belgian shapeshifting spirit (no accepted taxonomy) with three forms — avian, canine, and feline. Dogs and cats always know it for what it is.",
     habitat: "Urban fringes, plains, grassland, light woodland",
     range: "Belgium and the fringes of surrounding countries",
-    notes: "Stats here are the canine form. Forms (all I2/4 W6 E7 R4**): Avian B3 Q6×3 S2, 6L Reach −1, fly ×6; Canine B5 Q6×6 S4, 5M; Feline B2 Q6×4 S1, 4L Reach −1. 3D6 Initiative dice."
+    notes: "The sheet's printed block is the canine form; the avian and feline forms are under Forms. All forms I2/4 W6 E(7) R4**: Avian B3 Q6×3 S2, 6L Reach −1, flying ×6; Canine B5 Q6×6 S4, 5M; Feline B2 Q6×4 S2, 4L Reach −1. 3D6 Initiative dice. Fear works in canine form only, Hypnotic Song in avian form only.",
+    forms: [{ key: "avian", name: "Avian form", body: 3, quickness: 6, strength: 2 },
+            { key: "feline", name: "Feline form", body: 2, quickness: 6, strength: 2 }]
   },
   {
     name: "Meistersinger", page: 69,

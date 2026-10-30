@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.0 — 2026-10-29
+
+### Added
+- **The Kludde can change form** (p.67). Its sheet is the canine form, and the avian and feline
+  forms are under *Forms*: Avian B3 Q6 S2, Feline B2 Q6 S2, each with I2 W6 R4 and 3D6 Initiative.
+  Requires sr2e 0.125.0 or later.
+
+### Fixed
+- The Kludde's notes listed the feline form's Strength as 1. The book prints 2.
+
 ## 0.2.0 — 2026-10-04
 
 ### Added — a portrait for every critter
