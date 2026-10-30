@@ -44,6 +44,10 @@ for (const pack of packs.sort()) {
     if (doc._id && doc._key && doc._key !== `!${collection}!${doc._id}`) note(`${f}: _key "${doc._key}" should be "!${collection}!${doc._id}"`);
     if (doc._id) { if (ids.has(doc._id)) note(`${f}: duplicate _id with ${ids.get(doc._id)}`); else ids.set(doc._id, f); }
     if (doc.type === "npc") checkForms(f, doc);
+    // NPCData derives Reaction from Q, I and mod; the stored value is the printed one and must match.
+    const sy = doc.system ?? {};
+    if (doc.type === "npc" && sy.reaction?.value != null && Math.floor((Math.max(1, sy.quickness?.base ?? 1) + Math.max(1, sy.intelligence?.base ?? 1)) / 2) + (sy.reaction.mod ?? 0) !== sy.reaction.value)
+      note(`${f}: Reaction derives to a different value than the printed ${sy.reaction.value} (set reaction.mod)`);
   }
 }
 if (problems) { console.error(`\n${problems} problem(s) found.`); process.exit(1); }

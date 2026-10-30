@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.1 — 2026-10-30
+
+### Fixed
+- **39 critters showed a Reaction below the book's.** The system always works an NPC's Reaction
+  out as (Quickness + Intelligence) ÷ 2 plus a modifier, and the modifier was 0, so the printed
+  value was ignored. Each critter's modifier now lands on its printed Reaction, and Initiative
+  follows. Examples: Wild Hunt Leader 10 (was 7), Huntsman 8 (was 6), Brocken Bow 6 (was 3).
+  Critters already placed in a world keep the old value; re-import them from the compendium.
+
 ## 0.3.0 — 2026-10-29
 
 ### Added

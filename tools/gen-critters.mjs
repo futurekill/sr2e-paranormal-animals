@@ -71,7 +71,8 @@ function critter(x) {
       charisma: attr(x.c), intelligence: attr(x.i), willpower: attr(x.w),
       essence: { value: x.e, max: x.e },
       magic: { value: x.magic || 0, max: x.magic || 0, tradition: "none", type: x.magic ? "critter" : "none", totem: "" },
-      reaction: { base: 0, mod: 0, value: x.r },
+      // NPCData derives Reaction = ⌊(Q + I) ÷ 2⌋ + mod (attributes floored at 1), so mod lands it on the printed value.
+      reaction: { base: 0, mod: x.r - Math.floor((Math.max(1, x.q) + Math.max(1, x.i)) / 2), value: x.r },
       conditionMonitor: { physical: { value: 0, max: 10, overflow: 0 }, stun: { value: 0, max: 10, overflow: 0 }, overflow: 0 },
       armor: { ballistic: x.armor || 0, impact: x.armor || 0 },
       dicePools: { combat: { value: 0, max: 0, bonus: 0 }, magic: { value: 0, max: 0, bonus: 0 } },
