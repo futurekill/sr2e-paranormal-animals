@@ -1,6 +1,6 @@
 # Shadowrun 2E: Paranormal Animals of Europe
 
-A Foundry VTT V13 module bringing *Paranormal Animals of Europe* (FASA 7112) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The Awakened animals as ready-to-drop critter actors.
+A Foundry VTT module bringing *Paranormal Animals of Europe* (FASA 7112) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The Awakened animals as ready-to-drop critter actors.
 
 ## Contents
 
@@ -15,7 +15,7 @@ A Foundry VTT V13 module bringing *Paranormal Animals of Europe* (FASA 7112) to 
 
 ## Requirements
 
-- Foundry VTT V13
+- Foundry VTT V13 or V14
 - The `sr2e` system, version 0.125.0 or later
 
 ## Installation

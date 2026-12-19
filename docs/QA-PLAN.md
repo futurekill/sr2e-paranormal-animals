@@ -12,3 +12,6 @@
 ## Kludde forms (0.3.0)
 - [ ] Drag the Kludde in: the printed block is canine (B5 Q6 S4, R4, 3D6). *Forms* lists Avian and Feline.
 - [ ] Shift to Avian: B3 Q6 S2, R4, 3D6. Shift to Feline: B2 Q6 S2. Printed form brings back B5 S4.
+
+## Foundry v14
+- [x] On 14.369 every pack opens with no invalid entry (2026-12-19). Repeat on each new v14 build the table moves to.
